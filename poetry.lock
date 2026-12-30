@@ -1600,14 +1600,14 @@ docs = ["furo", "ipython", "myst-parser", "sphinx-copybutton", "sphinx-inline-ta
 
 [[package]]
 name = "sphinx-click"
-version = "6.2.0"
+version = "6.4.0"
 description = "Sphinx extension that automatically documents click applications"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["docs"]
 files = [
-    {file = "sphinx_click-6.2.0-py3-none-any.whl", hash = "sha256:1fb1851cb4f2c286d43cbcd57f55db6ef5a8d208bfc3370f19adde232e5803d7"},
-    {file = "sphinx_click-6.2.0.tar.gz", hash = "sha256:fc78b4154a4e5159462e36de55b8643747da6cda86b3b52a8bb62289e603776c"},
+    {file = "sphinx_click-6.4.0-py3-none-any.whl", hash = "sha256:068cae6b65ab9b477984370a44500e7e8d6816f89984526a774aa9d38fe5d02b"},
+    {file = "sphinx_click-6.4.0.tar.gz", hash = "sha256:fb4cc6fdc0981e2143a340fc93e0d7cde933db12df7080abd6b595b5f5b0391d"},
 ]
 
 [package.dependencies]
@@ -1617,7 +1617,7 @@ sphinx = ">=4.0"
 
 [package.extras]
 docs = ["reno"]
-test = ["pytest", "pytest-cov"]
+test = ["myst-parser", "pytest", "pytest-cov"]
 
 [[package]]
 name = "sphinx-copybutton"
@@ -2154,4 +2154,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12, <4"
-content-hash = "77a8c972d445e83151b0c17a61b2e5c01b6944446d99b775332dfbd69e4ea892"
+content-hash = "9d5826e036dd95cee7ec9e933dcd51e84f5b045c29a4a25fc2a2a970a569120b"
